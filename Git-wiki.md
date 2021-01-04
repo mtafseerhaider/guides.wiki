@@ -10,6 +10,13 @@
 [[7.2 Adding|Adding]]  
 [[7.3 Committing|Committing]]  
 [[7.4 Pushing|Pushing]]  
+[[8. Task 2|Task 2]]  
+[[8.1 Cloning|Cloning]]  
+[[8.2 Fetching|Fetching]]  
+[[8.3 Merging|Merging]]  
+[[8.4 Pulling|Pulling]]  
+[[8.5 Stashing|Stashing]]  
+[[9. Task 3|Task 3]] 
 
 ## What is VCS? 
 A Version Control System, short **VCS**, is a system that records its changes to a file or a set of files over time, so that you can recall specific **versions** later.  
