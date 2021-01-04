@@ -138,6 +138,6 @@ The local repository is located in the **objects folder** in the **.git** direct
 ![](https://testautomationu.applitools.com/course47/chapter3.2-img8.png)
 
 With **git push**, the commit(s) are sent **from local repository to the remote repository**. Assume we want to work as a team on a development project, we are going to need a **Git repository manager** like **GitHub**, **Bitbucket**, **GitLab**, **Gitbucket**, just to name a few, in place.  
-The push is always on some branch from the local repository to the project's remote repository manager. Let's say we have a **remote repository URL**:
+The push is always on some branch from the local repository to the project's remote repository manager. Let's say we have a **remote repository URL**:  
 [10] With **git remote add** origin <URL>, we setup remote reference for our local repository. Usually, we call it **origin**, but it actually doesn't matter how we call it, we could also name it Black Swan or whatever.   
 [11] With **git push origin <target branch>**, we push the local repository to the remote repository (target branch). With **git push – set-upstream origin main**,  we do all in one. We actually set the upstream origin main and push it directly to the remote repository. **In essence, We have pushed the local main branch to the corresponding remote main branch on the remote repository manager.**   
