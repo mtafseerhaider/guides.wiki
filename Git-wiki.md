@@ -49,7 +49,8 @@ Git has three main states, also called trees, that your files can reside in.
 
 There is lots of theoretical stuff to digest in so to make life easier for you, let's practice Git in Tasks.
 ## Task 1
-**Creating a Git repository.**
+**Creating a Git repository.**  
+
 Before we create a Git repo, let's learn about basic concepts in Git.  
 ### Fundamental Git Commands  
     [1] git --help
@@ -141,3 +142,72 @@ With **git push**, the commit(s) are sent **from local repository to the remote 
 The push is always on some branch from the local repository to the project's remote repository manager. Let's say we have a **remote repository URL**:  
 [10] With **git remote add** origin <URL>, we setup remote reference for our local repository. Usually, we call it **origin**, but it actually doesn't matter how we call it, we could also name it Black Swan or whatever.   
 [11] With **git push origin <target branch>**, we push the local repository to the remote repository (target branch). With **git push – set-upstream origin main**,  we do all in one. We actually set the upstream origin main and push it directly to the remote repository. **In essence, We have pushed the local main branch to the corresponding remote main branch on the remote repository manager.**   
+
+## Task 2
+**Getting ready for collaboration with team members**.  
+
+In this task, we'll learn about **cloning** an already existing remote repository, **fetching** changes made on the remote repository to the local repository, **merging** changes into the current active local branch, and finally, **pulling**, which is fetching and merging in one go.  
+
+### Cloning
+    [12] git clone <remote repository url>  
+    [13] git branch -vv
+![](https://testautomationu.applitools.com/course47/chapter3.3-img2.png)
+ 
+Cloning an already existing remote repository is similar to the concept of initializing, for example, from GitHub, Bitbucket or GitLab.  
+As soon as we have cloned the remote repository, we will also have a development environment as before, with the 3 boxes.  
+
+[12] With **git clone <remote repository url>** - you can **clone** the remote repository into 2 places — into the working directory and into the local repository.  
+
+As you know Git is a **distributed version control system**, which means the local repository is a **full-fledged copy of the remote repository** and acts just like it. By cloning an already existing repository, you will get an additional box for the remote repository, which is then automatically connected to your local development environment. **You don't have to additionally set the remote as upstream**.   
+
+[13] With **git branch -vv** - you can know about the active main branch and its connection to the origin main branch, which means the local main branch is connected to the remote repository main branch.  
+
+### Fetching
+    [14] git fetch  
+    [15] git branch -l -a
+![](https://testautomationu.applitools.com/course47/chapter3.3-img7.png)
+
+[14] By fetching, we get all the data — which means all the remote branches and all its objects, commits, snapshots, files — into the local repository.  
+Luckily, this does not touch, which means merge anything into the local checked out branch, in the working directory; nor the staging area.  
+
+[15] With **git branch -l -a** - you can see all the branches which are in the local repository.  
+
+### Merging
+    [16] git merge  
+
+![](https://testautomationu.applitools.com/course47/chapter3.3-img14.png)
+
+[16] With **git merge** - you can merge the changes which you have fetched into the local repository into the current active branch in the working directory, thereby also the staging area, which means the index file is updated accordingly.  
+A **fast-forward merge** is a merge from a branch into another, one where the target branch, usually the local master branch, has not diverged from the source branch.  
+
+### Pulling
+    [17] git pull
+
+![](https://testautomationu.applitools.com/course47/chapter3.3-img19.png)
+
+[17] By pulling, we fetch new data from the remote repository into the local repository, and also merge all the new things depending on the current active local branch into the working directory. The index gets also updated accordingly. **Pulling is the shortcut for fetching and merging**.   
+
+Notice that we cannot pull any changes as long as there are modified files in the working directory which would be changed by the commits we are pulling and trying to merge of course. To get the modified files away from the working directory, we can either commit them to the local repository of that branch. Or, if we don't want to commit them yet, we can put them with **stashing** in a stash in the working directory.  
+
+### Stashing
+    [18] git stash
+    [19] git stash list
+    [20] git stash pop
+    [21] git stash apply
+    [22] git reflog
+
+[18] With **git stash** - you can save the current state of changes in the working directory and the index. This command saves our local modifications away and **reverts the working directory back to a clean state to match the HEAD**, which means latest commit of the active checked out branch. The first stash with the zero index is called **WIP on the master branch**.  
+
+[19] With **git stash list** - you can see a list of all stashes Git has created.  
+[20] With **git stash pop** - you can apply the stash and delete it from the list.  
+[21] With **git stash apply** - you can apply the stash but it does not delete it from the list.  
+
+Note that **the stashes acts as a first in, last out process**. This means that **the latest stash is always on the top of the list**.  
+
+[22] The **git reflog** is especially helpful after some occasions when returning to work and don't exactly remembering what we have done in the repository before we left. Or if we just want to find a certain commit in the local Git history. Git reference log, short **reflog**, records and shows all the tips, HEADs, and the references which were updated on all the commits in the local repository, on all the branches, in the order in which we have referenced them last.   
+
+## Task 3
+**Push a local branch with some new tests to the remote repo and create a PR**.  
+
+In this task we will start looking at the first three of the most important advanced concepts in Git. Those are **branching**, **merging one branch into another branch**, and **rebasing a branch onto the state of another branch**.  
+
