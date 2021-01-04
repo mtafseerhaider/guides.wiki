@@ -1,10 +1,16 @@
 # Quick Guide to Using Git
 [[1. What is VCS?|What is VCS?]]  
 [[2. Benefits of using VCS|Benefits of using VCS]]  
-[[3. What is Git?|What is Git?]]
-[[4. Distributed Version Control System|Distributed Version Control System]]
-[[5. Three States, Three Trees|Three States, Three Trees]]
-[[6. Fundamental Git Commands|Fundamental Git Commands]]
+[[3. What is Git?|What is Git?]]  
+[[4. Distributed Version Control System|Distributed Version Control System]]  
+[[5. Three States, Three Trees|Three States, Three Trees]]  
+[[6. Fundamental Git Commands|Fundamental Git Commands]]  
+[[7. Task 1|Task 1]]  
+[[7.1 Initializing|Initializing]]  
+[[7.2 Adding|Adding]]  
+[[7.3 Committing|Committing]]  
+[[7.4 Pushing|Pushing]]  
+
 ## What is VCS? 
 A Version Control System, short **VCS**, is a system that records its changes to a file or a set of files over time, so that you can recall specific **versions** later.  
 * It is also called a Source Control System because in the context of software development, it is used to track and provide control over changes made to **source code**. Of course, it can also be used for maintaining documentation and configuration files of any kind. For example, for CI systems and CD pipelines.  
@@ -133,5 +139,5 @@ The local repository is located in the **objects folder** in the **.git** direct
 
 With **git push**, the commit(s) are sent **from local repository to the remote repository**. Assume we want to work as a team on a development project, we are going to need a **Git repository manager** like **GitHub**, **Bitbucket**, **GitLab**, **Gitbucket**, just to name a few, in place.  
 The push is always on some branch from the local repository to the project's remote repository manager. Let's say we have a **remote repository URL**:
-[10] With **git remote add** origin <URL>, we setup remote reference for our local repository. Usually, we call it **origin**, but it actually doesn't matter how we call it, we could also name it Black Swan or whatever. 
-[11] With **git push origin <target branch>**, we push the local repository to the remote repository (target branch). With **git push – set-upstream origin main**,  we do all in one. We actually set the upstream origin main and push it directly to the remote repository. **In essence, We have pushed the local main branch to the corresponding remote main branch on the remote repository manager.**  
+[10] With **git remote add** origin <URL>, we setup remote reference for our local repository. Usually, we call it **origin**, but it actually doesn't matter how we call it, we could also name it Black Swan or whatever.   
+[11] With **git push origin <target branch>**, we push the local repository to the remote repository (target branch). With **git push – set-upstream origin main**,  we do all in one. We actually set the upstream origin main and push it directly to the remote repository. **In essence, We have pushed the local main branch to the corresponding remote main branch on the remote repository manager.**   
