@@ -1,23 +1,4 @@
 # Quick Guide to Using Git
-[[1. What is VCS?|What is VCS?]]  
-[[2. Benefits of using VCS|Benefits of using VCS]]  
-[[3. What is Git?|What is Git?]]  
-[[4. Distributed Version Control System|Distributed Version Control System]]  
-[[5. Three States, Three Trees|Three States, Three Trees]]  
-[[6. Fundamental Git Commands|Fundamental Git Commands]]  
-[[7. Task 1|Task 1]]  
-[[7.1 Initializing|Initializing]]  
-[[7.2 Adding|Adding]]  
-[[7.3 Committing|Committing]]  
-[[7.4 Pushing|Pushing]]  
-[[8. Task 2|Task 2]]  
-[[8.1 Cloning|Cloning]]  
-[[8.2 Fetching|Fetching]]  
-[[8.3 Merging|Merging]]  
-[[8.4 Pulling|Pulling]]  
-[[8.5 Stashing|Stashing]]  
-[[9. Task 3|Task 3]] 
-
 ## What is VCS? 
 A Version Control System, short **VCS**, is a system that records its changes to a file or a set of files over time, so that you can recall specific **versions** later.  
 * It is also called a Source Control System because in the context of software development, it is used to track and provide control over changes made to **source code**. Of course, it can also be used for maintaining documentation and configuration files of any kind. For example, for CI systems and CD pipelines.  
